@@ -273,7 +273,7 @@ pub struct DecompressorOxide {
     finish: u8,
     /// The type of the current block.
     /// or if in a dynamic block, which huffman table we are currently
-    // initializing.
+    /// initializing.
     block_type: u8,
     /// 1 if the adler32 value should be checked.
     check_adler32: u32,
