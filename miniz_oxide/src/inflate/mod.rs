@@ -9,6 +9,8 @@ pub mod core;
 mod output_buffer;
 #[cfg(not(feature = "rustc-dep-of-std"))]
 pub mod stream;
+mod iterator;
+
 #[cfg(not(feature = "rustc-dep-of-std"))]
 use self::core::*;
 
